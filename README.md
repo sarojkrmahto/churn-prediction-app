@@ -52,17 +52,18 @@ churn-prediction-app/
    cd churn-prediction-app
    ```
 2. **Create and activate a virtual environment**
-  ```bash
-  python -m venv venv
-  source venv/bin/activate      # On Windows: venv\Scripts\activate
-  ```
+   ```bash
+   python -m venv venv
+   source venv/bin/activate      # On Windows: venv\Scripts\activate
+   ```
 3. **Install dependencies**
-  ```Bash
-  pip install -r requirements.txt
-  ```
+   ```Bash
+   pip install -r requirements.txt
+   ```
 4. **Run the Streamlit app**
-  ```Bash
-  streamlit run app.py
-  ```
+   ```Bash
+   streamlit run app.py
+   ```
+   
 ## License
 This project is licensed under the **GNU General Public License** — see the `LICENSE` file for details.
